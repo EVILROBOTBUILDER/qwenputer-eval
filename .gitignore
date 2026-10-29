@@ -1,0 +1,7 @@
+*.log
+*.npz
+*.json
+!package.json
+.venv/
+__pycache__/
+*.pyc
